@@ -1,0 +1,12 @@
+{
+  "uuid": "ac76773b-c329-4949-823f-736b1a9c2890",
+  "participant_name": "aspirant",
+  "project_name": "Lightlag — Shared Autonomy for Subsea Intervention Under Delay",
+  "ai_agent": "Claude Code",
+  "entrypoints": {
+    "tests": "python tests/test_scene.py",
+    "results": "python tools/run_eval.py --seeds 24",
+    "demo": "python tools/record_demo.py --seed 15",
+    "cockpit": "python tools/cockpit.py --seed 15"
+  }
+}
